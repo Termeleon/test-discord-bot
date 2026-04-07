@@ -1,0 +1,16 @@
+# Secrets
+discord-bot.env
+*.env
+
+# Systemd service file
+servicefile.txt
+
+# Downloads cache
+downloads/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
